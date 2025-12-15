@@ -1,4 +1,4 @@
-# 💸 Financial Risk Engine
+#  Financial Risk Engine
 
 One of ModelGuard's primary innovations is the ability to translate abstract statistical metrics (like KL Divergence) into concrete business impact.
 
