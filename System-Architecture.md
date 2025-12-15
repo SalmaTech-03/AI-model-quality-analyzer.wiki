@@ -1,13 +1,3 @@
-The error is happening because **Mermaid does not allow spaces** in the ID name of a subgraph (e.g., `Core Logic`) when you try to draw an arrow from it.
-
-To fix this, we need to:
-1.  Give the subgraph a simple ID (`CoreLogic`).
-2.  Add a label for the display text `["Core Logic"]`.
-3.  Connect the specific nodes *inside* the logic block to the Decision Matrix (this renders much cleaner on GitHub).
-
-**Copy and paste this corrected code block** into your Wiki page:
-
-```markdown
 # 🏗️ System Architecture
 
 ModelGuard follows an **Event-Driven, Modular Architecture** designed to decouple ingestion, analysis, and decision-making.
