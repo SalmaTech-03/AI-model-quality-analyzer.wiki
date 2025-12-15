@@ -1,6 +1,6 @@
 #  Operational Runbook
 
-This guide outlines the Standard Operating Procedures (SOP) for on-call engineers responding to ModelGuard alerts.
+This guide outlines the Standard Operating Procedures (SOP) for on-call engineers responding to AI-model-quality-analyzer alerts.
 
 ## Severity Levels
 
