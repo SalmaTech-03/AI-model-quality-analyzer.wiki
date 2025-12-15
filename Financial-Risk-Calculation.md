@@ -1,6 +1,6 @@
 #  Financial Risk Engine
 
-One of ModelGuard's primary innovations is the ability to translate abstract statistical metrics (like KL Divergence) into concrete business impact.
+AI-model-quality-analyzer's primary innovations is the ability to translate abstract statistical metrics (like KL Divergence) into concrete business impact.
 
 The **Financial Risk Engine** estimates the potential revenue loss caused by model degradation *before* ground truth labels are available.
 
@@ -9,7 +9,7 @@ The **Financial Risk Engine** estimates the potential revenue loss caused by mod
 Traditional monitoring reports:
 > *"Feature 'Age' has a drift score of 0.25."*
 
-ModelGuard reports:
+AI-model-quality-analyzer reports:
 > *"Current batch drift puts **$14,500** of revenue at risk due to increased error rates."*
 
 This allows MLOps teams to prioritize incidents based on **Value**, not just statistical noise.
