@@ -1,6 +1,6 @@
 #  Ethics: Fairness & Bias Auditing
 
-ModelGuard incorporates **Algorithmic Fairness** checks directly into the CI/CD pipeline. We treat bias as a bug.
+AI-model-quality-analyzer incorporates **Algorithmic Fairness** checks directly into the CI/CD pipeline. We treat bias as a bug.
 
 ## Methodology
 
