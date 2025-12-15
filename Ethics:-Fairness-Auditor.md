@@ -1,4 +1,4 @@
-# ⚖️ Ethics: Fairness & Bias Auditing
+#  Ethics: Fairness & Bias Auditing
 
 ModelGuard incorporates **Algorithmic Fairness** checks directly into the CI/CD pipeline. We treat bias as a bug.
 
@@ -22,7 +22,7 @@ The `FairnessMonitor` class automatically scans specific columns:
 *   `race`
 
 **Example Log Output:**
-> ⚠️ FAIRNESS AUDIT FAILED
+>  FAIRNESS AUDIT FAILED
 > Protected Group [Female]: Disparity 0.35 (Target > 0.8)
 
 **Action:** The dashboard turns the "Business Score" to **BIAS DETECTED** (Red), and the deployment pipeline is halted.
