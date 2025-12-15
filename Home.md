@@ -1,8 +1,10 @@
 #  Welcome to AI-model-quality-analyzer
 
-**ModelGuard AI** is an enterprise-grade Observability & Remediation platform for Machine Learning. It moves beyond passive monitoring to active reliability engineering.
+**ModelGuard AI is a production-style ML observability and reliability system designed to detect data drift, enforce data contracts, and trigger deterministic remediation actions.
 
-This Wiki serves as the **Single Source of Truth** for the architecture, operation, and governance of the platform.
+It moves beyond passive monitoring by implementing explicit circuit-breaker logic for failure modes such as target drift and fairness violations.
+
+This Wiki serves as the single source of truth for the system’s architecture, operational workflows, and governance decisions.
 
 ##  Documentation Structure
 
