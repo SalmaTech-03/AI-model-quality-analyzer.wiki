@@ -31,4 +31,6 @@ If a batch contains bad data, the API returns a **400 Bad Request** with a detai
 }
 ```
 
-##Operational Impact: This prevents "Silent Failures" where a model runs successfully but outputs garbage predictions.
+## Operational Impact: 
+
+This prevents "Silent Failures" where a model runs successfully but outputs garbage predictions.
