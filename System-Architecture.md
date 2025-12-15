@@ -1,6 +1,6 @@
 #  System Architecture
 
-ModelGuard follows an **Event-Driven, Modular Architecture** designed to decouple ingestion, analysis, and decision-making.
+AI-model-quality-analyzer follows an **Event-Driven, Modular Architecture** designed to decouple ingestion, analysis, and decision-making.
 
 ## High-Level Diagram
 
