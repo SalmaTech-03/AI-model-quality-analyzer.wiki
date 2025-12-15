@@ -1,4 +1,4 @@
-# 🏗️ System Architecture
+#  System Architecture
 
 ModelGuard follows an **Event-Driven, Modular Architecture** designed to decouple ingestion, analysis, and decision-making.
 
