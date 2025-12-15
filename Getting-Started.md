@@ -1,6 +1,6 @@
 **Title:** `Getting Started`
 
-# ⚡ Getting Started Guide
+#  Getting Started Guide
 
 ## Prerequisites
 *   **Python:** 3.10 or higher
