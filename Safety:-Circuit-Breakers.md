@@ -1,6 +1,6 @@
 **Title:** `Safety: Circuit Breakers`
 
-# ⛔ Safety: Circuit Breakers & Remediation
+#  Safety: Circuit Breakers & Remediation
 
 A key differentiator of ModelGuard is its **Deterministic Decision Engine**. We do not rely on human operators to interpret charts during an incident.
 
