@@ -1,4 +1,4 @@
-# 🔌 API Reference
+#  API Reference
 
 ModelGuard exposes a RESTful API via FastAPI.
 
