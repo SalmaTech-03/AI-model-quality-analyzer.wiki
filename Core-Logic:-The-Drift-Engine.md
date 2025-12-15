@@ -22,3 +22,9 @@ The `DriftAnalyzer` class (`app/core/drift_engine.py`) is the mathematical brain
 Not all features are equal. A drift in `ID` is noise; a drift in `Age` is critical.
 
 weighted_score = sum(feature_drift * feature_weight) / sum(weights)
+
+## Configuration (Knowledge Graph):
+Target (Class): Weight 10.0 (Critical)
+Sensitive (Race/Sex): Weight 5.0 (High)
+Demographic (Age): Weight 2.5 (Medium)
+Noise (Fnlwgt): Weight 0.1 (Low)
