@@ -1,6 +1,6 @@
 #  Welcome to AI-model-quality-analyzer
 
-**ModelGuard AI is a production-style ML observability and reliability system designed to detect data drift, enforce data contracts, and trigger deterministic remediation actions.
+**AI-model-quality-analyzer** is a production-style ML observability and reliability system designed to detect data drift, enforce data contracts, and trigger deterministic remediation actions.
 
 It moves beyond passive monitoring by implementing explicit circuit-breaker logic for failure modes such as target drift and fairness violations.
 
