@@ -1,6 +1,6 @@
 # Roadmap & Request for Comments (RFCs)
 
-This page tracks the strategic direction of ModelGuard AI.
+This page tracks the strategic direction of AI-model-quality-analyzer.
 
 ## Q3 2025 Goals
 *   [ ] **Prometheus Integration:** Expose drift metrics via `/metrics` endpoint for Grafana dashboards.
