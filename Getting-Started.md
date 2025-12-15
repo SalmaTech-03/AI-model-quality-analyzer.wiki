@@ -46,7 +46,7 @@ docker-compose up -d --build
 docker-compose logs -f
 Running the Test Suite
 We enforce strict quality control via Pytest.
-code
-Bash
+
+
 # Runs Smoke Tests, Unit Tests, and Data Contract validation
 pytest
