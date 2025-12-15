@@ -15,7 +15,7 @@ This Wiki serves as the **Single Source of Truth** for the architecture, operati
 *   **[[Governance: Data Contracts]]** - Schema validation and ingestion gates.
 *   **[[Ethics: Fairness Auditor]]** - Bias detection and the 4/5ths rule.
 
-### 💻 Developer Guide
+###  Developer Guide
 *   **[[Getting Started]]** - Local setup, Docker deployment, and testing.
 *   **[[API Reference]]** - Endpoints, SQL Analyst Mode, and payload examples.
 
