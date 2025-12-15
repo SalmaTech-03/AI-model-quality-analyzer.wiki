@@ -29,4 +29,6 @@ If a batch contains bad data, the API returns a **400 Bad Request** with a detai
     "Row 105 - Field 'class': value 'Maybe' is not allowed"
   ]
 }
+
+
 ##Operational Impact: This prevents "Silent Failures" where a model runs successfully but outputs garbage predictions.
