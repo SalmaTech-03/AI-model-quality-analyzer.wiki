@@ -25,6 +25,12 @@ weighted_score = sum(feature_drift * feature_weight) / sum(weights)
 
 ## Configuration (Knowledge Graph):
 Target (Class): Weight 10.0 (Critical)
+
+
 Sensitive (Race/Sex): Weight 5.0 (High)
+
+
 Demographic (Age): Weight 2.5 (Medium)
+
+
 Noise (Fnlwgt): Weight 0.1 (Low)
