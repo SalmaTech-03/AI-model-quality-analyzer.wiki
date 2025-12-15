@@ -1,4 +1,4 @@
-# 🔮 Roadmap & Request for Comments (RFCs)
+# Roadmap & Request for Comments (RFCs)
 
 This page tracks the strategic direction of ModelGuard AI.
 
