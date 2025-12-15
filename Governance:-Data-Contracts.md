@@ -1,7 +1,7 @@
 **Title:** `Governance: Data Contracts`
 
 
-# 🛡️ Governance: Data Contracts
+#  Governance: Data Contracts
 
 Data quality is the most common cause of model failure. ModelGuard enforces **Schema-on-Write** principles at the ingestion API level.
 
