@@ -1,7 +1,7 @@
 
 **Title:** `Core Logic: The Drift Engine`
 
-# 🧠 The Drift Engine
+#  The Drift Engine
 
 The `DriftAnalyzer` class (`app/core/drift_engine.py`) is the mathematical brain of the platform. It goes beyond simple mean comparisons to detect statistically significant shifts.
 
