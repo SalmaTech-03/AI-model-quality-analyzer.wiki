@@ -1,6 +1,6 @@
 #  API Reference
 
-ModelGuard exposes a RESTful API via FastAPI.
+AI-model-quality-analyzer exposes a RESTful API via FastAPI.
 
 ## Base URL
 `http://localhost:8000/api`
